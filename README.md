@@ -18,7 +18,7 @@ I enjoy building **real-world MERN applications** and exploring **Machine Learni
 - 💻 **Languages:** JavaScript, Python, C, C++  
 - 🌐 **Frontend:** React, HTML, CSS  
 - ⚙️ **Backend:** Node.js, Express.js  
-- 🗄️ **Database:** MongoDB  
+- 🗄️ **Database:** MongoDB,Redis,MySQL
 - 🤖 **Machine Learning:** Core concepts  
 - 🧠 **Generative AI:** LLM basics & prompt engineering  
 - 🔧 **Tools:** Git, GitHub, Postman

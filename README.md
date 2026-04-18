@@ -1,63 +1,43 @@
-# 👋 Hi, I'm Hrishikesh Bharadwaj
+# Hrishikesh Bharadwaj 👋
 
-I'm a Computer Science student and aspiring **Full-Stack / Backend Developer** from India 🇮🇳.  
-I enjoy building **real-world MERN applications** and exploring **Machine Learning and Generative AI fundamentals**.
+### Full-Stack Developer & GenAI Engineer
+Computer Science Engineering Student @ Assam Engineering College
 
----
-
-## 🚀 What I'm Currently Doing
-- 🧑‍💻 Building **MERN stack projects**
-- 🔐 Working on **JWT authentication & REST APIs**
-- 🗄️ Designing backend systems with **MongoDB**
-- 🤖 Learning **Machine Learning fundamentals**
-- 🧠 Exploring **Generative AI basics**
+Building scalable, intelligence-driven applications with a focus on **MERN Stack** and **Retrieval-Augmented Generation (RAG)**.
 
 ---
 
-## 🛠️ Skills
-- 💻 **Languages:** JavaScript, Python, C, C++  
-- 🌐 **Frontend:** React, HTML, CSS  
-- ⚙️ **Backend:** Node.js, Express.js  
-- 🗄️ **Database:** MongoDB,Redis,MySQL
-- 🤖 **Machine Learning:** Core concepts  
-- 🧠 **Generative AI:** LLM basics & prompt engineering  
-- 🔧 **Tools:** Git, GitHub, Postman
+### 💻 Technical Expertise
+
+- **Backend & Core:** Node.js, Express.js, Redis (Caching), JWT Authentication, RESTful APIs
+- **AI & Data Science:** LangChain, Vector Databases (Pinecone), Hugging Face, Scikit-learn, Pandas
+- **Databases:** MongoDB (Mongoose), SQL
+- **Frontend & State:** React.js, Redux Toolkit, Tailwind CSS
+- **Languages:** JavaScript (ES6+), Python, C, C++
 
 ---
 
-## 📌 Projects
-- 🔹 MERN Workout Tracker *(in progress)*  
-- 🔹 React Portfolio Website  
-- 🔹 Quiz App (JavaScript)  
-- 🔹 ML Practice Project  
+### 🛠️ Key Projects & Research
+
+* **GenAI Interview Platform (In Progress):** Implementing a RAG-based backend using Node.js and Vector embeddings to generate personalized technical interview reports.
+* **Mechanical Failure Prediction:** Developed a predictive maintenance system during my internship at **Indian Oil Corporation Limited (IOCL)** using Random Forest algorithms.
+* **Heart Disease Analytics:** Engineered a machine learning model for cardiac health prediction using Scikit-learn at **NIELIT**.
 
 ---
 
-## 🎯 Goals
-- Become a **job-ready backend / full-stack developer**
-- Build **production-level MERN applications**
-- Apply **ML concepts in real-world projects**
+### 💼 Professional Experience
+
+* **Winter Intern | Indian Oil Corporation Limited (IOCL)** Focused on industrial data analysis and mechanical failure modeling.
+* **Summer Intern | NIELIT Guwahati** Developed health-tech predictive models and refined Python-based data workflows.
+* **Tech Fellow | AlgoUniversity** Advanced training in Data Structures, Algorithms, and System Complexity analysis.
 
 ---
 
-## 📫 Connect With Me
-- GitHub: https://github.com/hrishikesh23-152-cloud  
-- LinkedIn: https://www.linkedin.com/in/hbj04/
+### 🌐 Connect with Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](your-linkedin-link)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hrishikesh23-152-cloud)
 
-⭐ Always learning. Always building.
+---
 
-<!--
-**hrishikesh23-152-cloud/hrishikesh23-152-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Focusing on the intersection of robust backend architecture and Generative AI.
